@@ -10,6 +10,7 @@ If you have an existing pylon resource pack and are looking to migrate to using 
 The Rebar Pack Generator can handle generation & usage of lots of different minecraft assets, below you can learn how to add/use the ones you need:
 - [Custom Item Models]
 - [Custom Block Models]
+- [Custom Armor Textures]
 
 After you've added all your assets you'll want to see [Pack Generation]!
 
