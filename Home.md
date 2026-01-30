@@ -1,1 +1,3 @@
-Welcome to the rebar-pack-generator-template wiki!
+Welcome to the Wiki! See [Setup]!
+
+[Setup]: https://github.com/pylonmc/rebar-pack-generator-template/wiki/Setup
