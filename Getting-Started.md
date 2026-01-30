@@ -10,6 +10,8 @@ It's not *required* for using the generator, but it's good for separating your p
 The first thing you should understand is that all of the files you need to modify or that you will be adding will all fall under the `input/` folder.
 All files that you would normally have in the resource pack zip, go under the input folder.
 
+The generator will automatically handle adding any textures you supply it with to the blocks & items atlases respectively, you do not need to do it yourself.
+
 ## Pack & Generator Settings
 If you've made resource packs before you should be familiar with the `pack.mcmeta` and `pack.png`, if you aren't [here][mcmeta] is a tutorial from Minecraft themselves.
 
