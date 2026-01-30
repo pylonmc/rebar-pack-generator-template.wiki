@@ -4,7 +4,7 @@
 
 ## Getting Started
 The first thing you should do after setting up your repository is rewriting the `README.md` for your own resource pack.
-It's not *required* for using the generator, but it's good for separating your pack, from the rebar pack generator template.
+It's not *required* for using the generator, but it's good for separating your pack from the rebar pack generator template.
 
 ## The Generator
 The first thing you should understand is that all of the files you need to modify or that you will be adding will all fall under the `input/` folder.
