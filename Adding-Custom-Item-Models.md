@@ -40,6 +40,9 @@ In [getting started] you should have made a folder at `input/assets/<addon>/`, a
 
 </details>
 
+> [!NOTE]
+> If you're making/using vanilla styled 2d item textures for armor pieces, you should also check out [Custom Armor Textures]
+
 > [!NOTE]  
 > If you don't know the vanilla item model for a rebar item, turn off all resource packs  
 > and look at the rebar item. Whatever vanilla item you see is the vanilla item model.   
@@ -161,6 +164,7 @@ Next you may want to continue [Adding Assets] or go on to [Pack Generation]
 
 [getting started]: https://github.com/pylonmc/rebar-pack-generator-template/wiki/Getting-Started
 [Adding Assets]: https://github.com/pylonmc/rebar-pack-generator-template/wiki/Adding-Assets
+[Custom Armor Textures]: https://github.com/pylonmc/rebar-pack-generator-template/wiki/Adding-Custom-Armor-Textures
 [Pack Generation]: https://github.com/pylonmc/rebar-pack-generator-template/wiki/Pack-Generation
 
 [Generated 2d Model]: #Generated-2d-model
