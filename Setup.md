@@ -1,3 +1,6 @@
+# Prerequisites
+Before using the rebar pack generator, you should have a general understanding of minecraft java edition resource packs, in terms of both using and creating them.
+
 # Setup
 First start by going to the [home page of this repo](https://github.com/pylonmc/rebar-pack-generator-template) and pressing the green "Use this template" button on the top right of the screen. After going through the options you should have your very own repository to start building your pack in!
 
