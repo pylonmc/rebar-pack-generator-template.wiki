@@ -2,4 +2,4 @@ For now you just put in the vanilla assets, however we do have a utility for aut
 
 Under the [Rebar Item Definition] for an armor item piece, simply add `"create_trims": "<piece>"` to the definition.    
     - `<piece>` should be be one of `helmet`, `chestplate`, `leggings`, `boots`    
-And the generator will automatically create the item assets for it.
+And the generator will automatically create the item assets & model conditions for it.
