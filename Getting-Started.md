@@ -43,9 +43,9 @@ Finally the `"pack_squash"` option controls whether [pack squash](https://github
 Pack squash minimizes the size & load times of resource packs. If `"pack_squash"` is enabled, our default configuration will be used to losslessly reduce the size & load times of the pack.
 
 ## Pack Structure
-The last steps before adding custom pylon item, block, armor, etc, assets to your pack, is setting up the pack structure.
+The last steps before adding custom rebar item, block, armor, etc, assets to your pack, is setting up the pack structure.
 If you've made a resource pack for Minecraft before, this should feel pretty familiar.
-First you should create an `assets/` folder inside the `input/` folder, then inside of it create another folder with the same name as your rebar addon's id, but all lowercase. For example, "rebar" or "pylon".
+First you should create an `assets/` folder inside the `input/` folder, then inside of it create another folder with the same name as your rebar addon's id, but all lowercase. For example, "rebar" or "pylon". Normally when making resource packs in minecraft you have a `assets/minecraft` folder, but because these assets are for you rebar addon, it should be named as such.
 
 After you've done that you're ready to start actually adding & generating assets!
 
