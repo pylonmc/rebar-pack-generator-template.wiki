@@ -3,7 +3,7 @@
 > All pages from this point onward involve editing your own pack repository.
 
 ## Getting Started
-The first thing you should do after setting up your repository is rewriting the `README.md` and for your own resource pack.
+The first thing you should do after setting up your repository is rewriting the `README.md` for your own resource pack.
 It's not *required* for using the generator, but it's good for separating your pack, from the rebar pack generator template.
 
 ## The Generator
