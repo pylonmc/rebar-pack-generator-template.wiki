@@ -76,7 +76,7 @@ Some pylon items you may want a custom model file for, such as 3d items, dyeable
 
 1. First, create your [item model] and any texture's you need, [Blockbench] is a tool made by the creators of Minecraft that can help you do that.
 This should be a `.json` file and `.png` texture(s) (if any are needed).
-    a. When making the model make sure you save any of the textures under the `inputs/assets/<addon>/textures/item/` folder, just like normal resource packs
+    a. When making the model make sure you save any of the textures somewhere under the `inputs/assets/<addon>/textures/item/` folder
 2. Put the item model under `input/assets/<addon>/models/item/`
     a. You can name the model whatever you want but it's recommended to name it the same as your rebar item definition
 
