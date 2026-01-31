@@ -634,10 +634,9 @@ Next you may want to continue [Adding Assets] or go on to [Pack Generation]
 [adding custom item models]: https://github.com/pylonmc/rebar-pack-generator-template/wiki/Adding-Custom-Item-Models
 [Pack Generation]: https://github.com/pylonmc/rebar-pack-generator-template/wiki/Pack-Generation
 
-[Generated 2d Model]: #Generated-2d-model
-[Simple Model]: #Simple-model
-[Block Item Model]: #Block-item-model
-[Advanced Model]: #Advanced-model
+[Generated Cube Model]: #Generated-cube-model
+[Simple Block Model]: #Simple-block-model
+[Advanced Block Model]: #Advanced-block-model
 
 [vanilla block state definitions]: https://minecraft.wiki/w/Blockstates_definition
 [item display]: https://minecraft.wiki/w/Display#Item_Displays
