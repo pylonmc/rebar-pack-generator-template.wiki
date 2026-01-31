@@ -105,7 +105,7 @@ for the item. No additional work necessary.
 ## Advanced Model
 For more complex items, like items with use animations (think a crossbow, spyglass, etc), you may want/need to use an advanced model that takes advantage of [item model definition]s. For an example on a real item that uses this, see the [confetti popper] from pylon.
 
-1. First actually create whatever models, textures, and [item model definition] you need for the pylon item, and move the models & texture files under the input folder and the normal resource pack folder structure. (`input/assets/<addon>/models/item/` and `input/assets/<addon>/textures/item`
+1. First actually create whatever models, textures, and [item model definition] you need for the rebar item, and move the models & texture files under the input folder and the normal resource pack folder structure. (`input/assets/<addon>/models/item/` and `input/assets/<addon>/textures/item`
 2. Then go back to your rebar item definition and add a new empty json object under `"model"`. It should look something like this:
 ```json
 {
