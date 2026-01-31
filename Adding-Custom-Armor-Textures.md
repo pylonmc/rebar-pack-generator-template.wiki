@@ -6,3 +6,16 @@ For now it just overlays the vanilla trim overlay textures, so if you are doing 
 Under the [Rebar Item Definition] for an armor item piece, simply add `"create_trims": "<piece>"` to the definition.    
     - `<piece>` should be be one of `helmet`, `chestplate`, `leggings`, `boots`    
 And the generator will automatically create the item assets & model conditions for it.
+
+For example you might have: `input/assets/pylon/items/armor/bronze_boots.json` which looks like:
+```json
+{
+    "author": "Pandicka",
+    "vanilla": "minecraft:copper_boots",
+    "create_trims": "boots"
+}
+```
+Which would automatically create the models & model conditions for showing trims on the item.
+
+
+[Rebar Item Definition]: https://github.com/pylonmc/rebar-pack-generator-template/wiki/Adding-Custom-Item-Models#rebar-item-definition
