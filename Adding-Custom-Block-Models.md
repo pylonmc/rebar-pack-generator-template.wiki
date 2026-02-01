@@ -629,9 +629,11 @@ After you've done that, you should be good to go.
 
 Next you may want to continue [Adding Assets] or go on to [Pack Generation]
 
+[pylon]: https://github.com/pylonmc/pylon
 [getting started]: https://github.com/pylonmc/rebar-pack-generator-template/wiki/Getting-Started
 [Adding Assets]: https://github.com/pylonmc/rebar-pack-generator-template/wiki/Adding-Assets
 [adding custom item models]: https://github.com/pylonmc/rebar-pack-generator-template/wiki/Adding-Custom-Item-Models
+[rebar item definitions]: https://github.com/pylonmc/rebar-pack-generator-template/wiki/Adding-Custom-Item-Models#rebar-item-definition
 [Pack Generation]: https://github.com/pylonmc/rebar-pack-generator-template/wiki/Pack-Generation
 
 [Generated Cube Model]: #Generated-cube-model
