@@ -528,6 +528,13 @@ All rebar block state definitions fall under the `input/assets/<addon>/blocks` f
 ```
 `"author"` is an optional field where you can give credit to whomever made the model/textures for the item.    
 
+> [!NOTE]
+> If for some reason you cannot name the file after the id of the block    
+> then you can manually define the id inside of the definition json     
+> under ``"id": "<whatever-the-id-is>"``. You might need to do this    
+> if it contains characters unsupported in file names, or if there   
+> is a collision of id's somehow.
+
 After you've created your rebar block state definition, you'll setup the model/variants.   
 If you're unsure what kind of model you're using, check out [Generated Cube Model] first.
 - [Generated Cube Model]
