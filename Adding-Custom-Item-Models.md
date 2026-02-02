@@ -5,6 +5,8 @@
 ## Understanding Rebar Items
 All custom items using rebar have a custom id, for example the bronze ingot from pylon has an id of `pylon:bronze_ingot`, similar to how all Minecraft items have an id such as `minecraft:iron_ingot`. Rebar items will always have a [custom model data string] with their custom id. Resource packs can check the custom model data strings, and use it to change the model rendered, for example, to make a copper ingot use our own custom bronze ingot model.
 
+Similarly lots of rebars gui items will do the same, they include a custom model data string to identify them.
+
 More complicated items may have additional custom model data, but for now we will just focus on simple item models.
 
 ## Subfolders
@@ -16,7 +18,7 @@ A rebar item definition is a `.json` file that stores data about the rebar item 
 
 In [getting started] you should have made a folder at `input/assets/<addon>/`, all rebar item definitions fall under `input/assets/<addon>/items/`.
 
-1. Create the definition file for your rebar item at `input/assets/<addon>/items/<id>.json`, for example, the bronze ingot from pylon would be `input/assets/pylon/items/bronze_ingot.json`.
+1. Create the definition file for your rebar item at `input/assets/<addon>/items/<id>.json`, for example, the bronze ingot from pylon would be `input/assets/pylon/items/bronze_ingot.json`.    
 
 2. Copy & paste the json below into your newly created file, all definitions will have different contents, but they all start from the same place.
 ```json
@@ -27,6 +29,13 @@ In [getting started] you should have made a folder at `input/assets/<addon>/`, a
 ```
 `"author"` is an optional field where you can give credit to whomever made the model/textures for the item.    
 `"vanilla"` is a **required** field which should be set to the vanilla item model used by the pylon item.
+
+> [!NOTE]  
+> If you don't know the vanilla item model for a rebar item, turn off all resource packs  
+> and look at the rebar item. Whatever vanilla item you see is the vanilla item model.   
+> If you see a diamond, the id would be `"minecraft:diamond"`, if you aren't sure what the id    
+> of the item is, use [advanced tooltips] and look at the **vanilla** item, **not** the rebar item.   
+> and there will be a small gray line formatted like `"minecraft:<id>"`, that is your vanilla item model
 
 <details>
 <summary>For example, the bronze ingot for pylon looks like this (Click to expand/collapse)</summary>
@@ -41,14 +50,11 @@ In [getting started] you should have made a folder at `input/assets/<addon>/`, a
 </details>
 
 > [!NOTE]
-> If you're making/using vanilla styled 2d item textures for armor pieces, you should also check out [Custom Armor Textures]
-
-> [!NOTE]  
-> If you don't know the vanilla item model for a rebar item, turn off all resource packs  
-> and look at the rebar item. Whatever vanilla item you see is the vanilla item model.   
-> If you see a diamond, the id would be `"minecraft:diamond"`, if you aren't sure what the id    
-> of the item is, use [advanced tooltips] and look at the **vanilla** item, **not** the rebar item.   
-> and there will be a small gray line formatted like `"minecraft:<id>"`, that is your vanilla item model
+> If for some reason you cannot name the file after the id of the item    
+> then you can manually define the id inside of the definition json     
+> under ``"id": "<whatever-the-id-is>"``. You might need to do this    
+> if it contains characters unsupported in file names, or if there   
+> is a collision of id's somehow.
 
 After you've created & setup the first 2 parts of your rebar item definition, you'll setup the model.   
 If you're unsure what kind of model you're using, check out [Generated 2d Model] first.
@@ -56,6 +62,10 @@ If you're unsure what kind of model you're using, check out [Generated 2d Model]
 - [Simple Model]
 - [Block Item Model]
 - [Advanced Model]
+
+> [!NOTE]
+> If you're making/using vanilla styled 2d item textures for armor pieces,    
+> you should also check out [Custom Armor Textures]
 
 ## Generated 2d Model
 Most pylon items won't require anything more than a simple individual texture.
