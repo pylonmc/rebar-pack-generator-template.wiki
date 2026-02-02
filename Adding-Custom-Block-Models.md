@@ -1,6 +1,6 @@
 > [!IMPORTANT]  
 > Make sure you have completed [getting started] before going any further!   
-> All pages from this point onward involve editing your own pack repository & assets.
+> All pages from this point onward involve editing your own pack repository & assets.    
 > You should also have a good understanding of [vanilla block state definitions]    
 > Especially if you are trying to do rebar blocks that utilize block states
 
